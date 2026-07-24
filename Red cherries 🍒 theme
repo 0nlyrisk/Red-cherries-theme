@@ -4,7 +4,7 @@
   "version": "1.1",
   "authors": [
     {
-      "name": "⁷𝐌 𝐑𝐢𝐬𝐤",
+      "name": "⁷𐌌❟❛❟𝐑𝐢𝐬𝐤",
       "id": "1113130615630471290"
     }
   ],
@@ -215,6 +215,9 @@
     ],
     "PANEL_BG": [
       "#000000"
+    ],
+    "BACKGROUND_BASE_LOWEST": [
+      "#0A0A0A"
     ]
   },
   "rawColors": {
