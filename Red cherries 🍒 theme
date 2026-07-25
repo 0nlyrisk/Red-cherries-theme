@@ -377,7 +377,48 @@
   "plus": {
     "version": 0,
     "iconpack": "rosiecord-plumpy",
-    "mentionLineColor": "#fddde2"
+    "mentionLineColor": "#fddde2",
+    "backgroundImageUrl": "https://files.catbox.moe/29peq5.jpg",
+    "backgroundAlpha": 0.4,
+    "blur": 0.75,
+    "customIconOverlays": true,
+    "customMessageMentionLineColor": true,
+    "icons": {
+      "ic_new_pins": [
+        "#f20e34"
+      ],
+      "reply_bar": [
+        "#f20e34"
+      ],
+      "mention_pill": [
+        "#f20e34"
+      ],
+      "mention_line": [
+        "#f20e34"
+      ],
+      "StatusOnline": [
+        "#23a55a"
+      ],
+      "StatusMobileOnline": [
+        "#23a55a"
+      ],
+      "StatusIdle": [
+        "#f0b232"
+      ],
+      "StatusDND": [
+        "#f23f43"
+      ],
+      "StatusOffline": [
+        "#80848e"
+      ],
+      "StatusStreaming": [
+        "#593695"
+      ]
+    },
+    "themes+": {
+      "customIconOverlays": true,
+      "customMessageMentionLineColor": true
+    }
   },
   "spec": 2,
   "background": {
